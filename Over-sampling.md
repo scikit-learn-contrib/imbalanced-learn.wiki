@@ -15,6 +15,11 @@ Parameters:
 * ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples)
 * random_state : Seed for random numbers generation.
 
+Methods:
+* fit : Find the target statistics to determine the minority class, and the number of samples in each class.
+* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_transform : Automatically performs both fit and transform.
+
 ### bSMOTE1 - Borderline SMOTE - type 1
 bSMOTE1 is an object that generates synthetic samples by applying the SMOTE algorithm, but only to samples that are near the border between different classes. 
 
@@ -27,6 +32,11 @@ Parameters:
 * k : Number of nearest neighbours to use when generating synthetic samples.
 * ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples)
 * random_state : Seed for random numbers generation.
+
+Methods:
+* fit : Find the target statistics to determine the minority class, and the number of samples in each class.
+* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_transform : Automatically performs both fit and transform.
 
 ### bSMOTE2 - Borderline SMOTE - type 2
 bSMOTE2 is an object that generates synthetic samples by applying the SMOTE algorithm, but only to samples that are near the border between different classes. 
@@ -41,6 +51,11 @@ Parameters:
 * ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples)
 * random_state : Seed for random numbers generation.
 
+Methods:
+* fit : Find the target statistics to determine the minority class, and the number of samples in each class.
+* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_transform : Automatically performs both fit and transform.
+
 ### Support vector SMOTE
 SVM_SMOTE is an object that generate synthetic samples using the SMOTE method, but only for borderline samples. However, unlike the usual borderline smote, this method uses support vector as borderline samples.
 
@@ -54,3 +69,8 @@ Parameters:
 * ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples)
 * svm_args : Dictionary to pass any arguments to the scikit-learn object SVC
 * random_state : Seed for random numbers generation.
+
+Methods:
+* fit : Find the target statistics to determine the minority class, and the number of samples in each class.
+* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_transform : Automatically performs both fit and transform.
