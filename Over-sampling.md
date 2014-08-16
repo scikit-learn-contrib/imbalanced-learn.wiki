@@ -42,3 +42,15 @@ Parameters:
 * random_state : Seed for random numbers generation.
 
 ### Support vector SMOTE
+SVM_SMOTE is an object that generate synthetic samples using the SMOTE method, but only for borderline samples. However, unlike the usual borderline smote, this method uses support vector as borderline samples.
+
+First, the support vectors of the minority class are found by fitting an SVM classification object. Then, similarly to bSMOTE(1&2), m nearest neighbours for every minority support vector are found. Samples that are completely surrounded by majority samples, i.e.: all m nearest neighbours belong to the majority class, are considered to be noise and left out of the process. 
+
+Samples with at most m/2 NNs from the majority class are considered to be safe, while samples for which the number of NNs from the majority class is greater than m<2 (but not m) are considered in danger. Synthetic samples are created via interpolation for samples in danger and extrapolation of safe samples.
+
+Parameters:
+* m : Number of nearest neighbours to use when deciding if a sample is in danger.
+* k : Number of nearest neighbours to use when generating synthetic samples.
+* ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples)
+* svm_args : Dictionary to pass any arguments to the scikit-learn object SVC
+* random_state : Seed for random numbers generation.
