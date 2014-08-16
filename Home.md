@@ -26,7 +26,7 @@ Bellow is a list of the methods currently implemented in this module.
     3. bSMOTE(1&2) - Borderline SMOTE of types 1 and 2
     4. SVM_SMOTE - Support Vectors SMOTE
 
-All objects in this module transform a data set D = (X, y) of a (numpy) array of features and a (numpy) arry of labels into a new, resampled dataset D' = (X', y'). There are three methods to do so.
+All objects in this module transform a data set D = (X, y) of a (numpy) array of features and a (numpy) array of labels into a new, resampled dataset D' = (X', y'). There are three methods to do so.
 
 Methods:
 * fit : Find the target statistics to determine the minority class, and the number of samples in each class. Takes (X, y) as parameters.
