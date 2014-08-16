@@ -66,7 +66,8 @@ Samples with at most m/2 NNs from the majority class are considered to be safe, 
 Parameters:
 * m : Number of nearest neighbours to use when deciding if a sample is in danger.
 * k : Number of nearest neighbours to use when generating synthetic samples.
-* ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples)
+* step_out : The step size when extrapolating safe support samples.
+* ratio : Controls the number of synthetic samples to generate. The number of new samples is given by int(ratio * num_minority_samples).
 * svm_args : Dictionary to pass any arguments to the scikit-learn object SVC
 * random_state : Seed for random numbers generation.
 
