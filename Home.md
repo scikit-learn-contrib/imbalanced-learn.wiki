@@ -43,9 +43,6 @@ Dependencies.
 This is a work in progress. Any comments, suggestions or corrections are welcome.
 
 References:
-
-SMOTE - "SMOTE: synthetic minority over-sampling technique" by Chawla, N.V et al.
-
-Borderline SMOTE -  "Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning, Hui Han, Wen-Yuan Wang, Bing-Huan Mao"
-
-SVM_SMOTE - "Borderline Over-sampling for Imbalanced Data Classification, Nguyen, Cooper, Kamei"
+* SMOTE - "SMOTE: synthetic minority over-sampling technique" by Chawla, N.V et al.
+* Borderline SMOTE -  "Borderline-SMOTE: A New Over-Sampling Method in Imbalanced Data Sets Learning, Hui Han, Wen-Yuan Wang, Bing-Huan Mao"
+* SVM_SMOTE - "Borderline Over-sampling for Imbalanced Data Classification, Nguyen, Cooper, Kamei"
