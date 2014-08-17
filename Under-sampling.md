@@ -13,7 +13,7 @@ Methods:
 * fit_transform : Automatically performs both fit and transform.
 
 ### TomekLinks
-TomekLinks is an object that identifies all Tomek link between the majority and minority class and eliminates the link element that belongs to the majority class.
+TomekLinks is an object that identifies all Tomek links between the majority and minority classes and eliminates the link element that belongs to the majority class.
 
 Parameters:
 
