@@ -4,7 +4,7 @@ The pipeliine object offers a way to concatenate many of the objects in this mod
 
 Example usage:
 
-***
+*** python
 
 from UnbalancedDataset import TomekLinks, UnderSampler, SVM_SMOTE, Pipeline 
 
