@@ -5,9 +5,13 @@ The pipeliine object offers a way to concatenate many of the objects in this mod
 Example usage:
 
 ```` python 
-from UnbalancedDataset import TomekLinks, UnderSampler, SVM_SMOTE, Pipeline 
-x, y = ... (your data set)
-pip = Pipeline(x, y)
-my_pipeline = [TomekLinks(), SVM_SMOTE(svm_args = {'class_weight' = 'auto'}), UnderSampler(ratio = 2)]
-x', y' = pip.pipeline(my_pipeline)
+from imblearn.pipeline import make_pipeline
+from imblearn.under_sampling import NearMiss
+from imblearn.under_sampling import RepeatedEditedNearestNeighbours
+from sklearn.datasets import load_iris
+X, y = load_iris().data, load_iris().target
+nm = NearMiss()
+renn = RepeatedEditedNearestNeighbours()
+pipeline = make_pipeline(nm, renn)
+X_resampled, y_resampled = pipeline.fit_sample(X,y)
 ````
