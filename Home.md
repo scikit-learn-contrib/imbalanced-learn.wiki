@@ -16,22 +16,32 @@ Resampling techniques are divided in two categories:
 Bellow is a list of the methods currently implemented in this module.
 
 * Under-sampling
-    1. Random majority under-sampling with replacement
-    2. Extraction of majority-minority Tomek links
-    3. Under-sampling with Cluster Centroids
+
+    Random majority under-sampling with replacement
+    1. Extraction of majority-minority Tomek links
+    2. Under-sampling with Cluster Centroids
+    3. NearMiss-(1 & 2 & 3)
+    4. Condensend Nearest Neighbour
+    5. One-Sided Selection
+    6. Neighboorhood Cleaning Rule
+    7. Edited Nearest Neighbours
+    8. Instance Hardness Threshold
+    9. Repeated Edited Nearest Neighbours
+
 
 * Over-sampling
     1. Random minority over-sampling with replacement
     2. SMOTE - Synthetic Minority Over-sampling Technique
     3. bSMOTE(1&2) - Borderline SMOTE of types 1 and 2
     4. SVM_SMOTE - Support Vectors SMOTE
+    5. ADASYN - Adaptive synthetic sampling approach for imbalanced learning
 
 All objects in this module transform a data set D = (X, y) of a (numpy) array of features and a (numpy) array of labels into a new, resampled dataset D' = (X', y'). There are three methods to do so.
 
 Methods:
 * fit : Find the target statistics to determine the minority class, and the number of samples in each class. Takes (X, y) as parameters.
-* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
-* fit_transform : Automatically performs both fit and transform. Takes (X, y) as parameters.
+* sample : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_sample : Automatically performs both fit and transform. Takes (X, y) as parameters.
 
 Example:
 ![SMOTE comparison](http://i.imgur.com/s8JHWPp.png)
