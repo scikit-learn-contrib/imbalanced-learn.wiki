@@ -17,16 +17,16 @@ Bellow is a list of the methods currently implemented in this module.
 
 * Under-sampling
 
-    Random majority under-sampling with replacement
-    1. Extraction of majority-minority Tomek links
-    2. Under-sampling with Cluster Centroids
-    3. NearMiss-(1 & 2 & 3)
-    4. Condensend Nearest Neighbour
-    5. One-Sided Selection
-    6. Neighboorhood Cleaning Rule
-    7. Edited Nearest Neighbours
-    8. Instance Hardness Threshold
-    9. Repeated Edited Nearest Neighbours
+    1. Random majority under-sampling with replacement
+    2. Extraction of majority-minority Tomek links
+    3. Under-sampling with Cluster Centroids
+    4. NearMiss-(1 & 2 & 3)
+    5. Condensend Nearest Neighbour
+    6. One-Sided Selection
+    7. Neighboorhood Cleaning Rule
+    8. Edited Nearest Neighbours
+    9. Instance Hardness Threshold
+    10. Repeated Edited Nearest Neighbours
 
 
 * Over-sampling
