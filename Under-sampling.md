@@ -9,8 +9,8 @@ Parameters:
 
 Methods:
 * fit : Find the target statistics to determine the minority class, and the number of samples in each class.
-* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
-* fit_transform : Automatically performs both fit and transform.
+* sample : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_sample : Automatically performs both fit and sample.
 
 ### TomekLinks
 TomekLinks is an object that identifies all Tomek links between the majority and minority classes and eliminates the link element that belongs to the majority class.
@@ -19,8 +19,8 @@ Parameters:
 
 Methods:
 * fit : Find the target statistics to determine the minority class, and the number of samples in each class.
-* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
-* fit_transform : Automatically performs both fit and transform.
+* sample : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_sample : Automatically performs both fit and sample.
 
 ### ClusterCentroids
 ClusterCentroids is an object that under-samples the majority by replacing cluster of samples by the cluster centroid of a KMeans algorithm.
@@ -34,5 +34,5 @@ Parameters:
 
 Methods:
 * fit : Find the target statistics to determine the minority class, and the number of samples in each class.
-* transform : Returns the re sampled version of the original data set (X, y) passed to fit.
-* fit_transform : Automatically performs both fit and transform.
+* sample : Returns the re sampled version of the original data set (X, y) passed to fit.
+* fit_sample : Automatically performs both fit and sample.
