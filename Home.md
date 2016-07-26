@@ -1,9 +1,9 @@
-Welcome to the UnbalancedDataset wiki!
+Welcome to the imbalanced-learn wiki!
 
-UnbalancedDataset
+imbalanced-learn
 =================
 
-UnbalancedDataset is a python module offering a number of resampling techniques commonly used in datasets showing strong between-class imbalance.
+imbalanced-learn is a python module offering a number of resampling techniques commonly used in datasets showing strong between-class imbalance.
 
 Most classification algorithms will only perform optimally when the number of samples of each class is roughly the same. Highly skewed datasets, where the minority class is heavily outnumbered by one or more classes, have proven to be a challenge while, at the same time, becoming more and more common.
 
