@@ -47,8 +47,9 @@ Example:
 ![SMOTE comparison](http://i.imgur.com/s8JHWPp.png)
 
 Dependencies.
-* Numpy
-* Scikit-Learn
+* scipy
+* numpy
+* scikit-learn
 
 This is a work in progress. Any comments, suggestions or corrections are welcome.
 
